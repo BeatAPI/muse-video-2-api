@@ -33,7 +33,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+Homepage = "https://beatapi.io/muse-video-2-api"
 Documentation = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
 Repository = "https://github.com/BeatAPI/muse-video-2-api"
 Issues = "https://github.com/BeatAPI/muse-video-2-api/issues"
