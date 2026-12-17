@@ -1,0 +1,22 @@
+# Cursor Project Rules — BeatAPI Meta Muse Video 2 & Muse Image 2
+# Save this block into .cursor/rules/beatapi-muse-2.mdc or Project Rules.
+
+When generating code or API calls for Meta Muse Video 2 or Muse Image 2 on BeatAPI:
+- Base URL: https://api.beatapi.io (Authorization: Bearer $BEATAPI_API_KEY)
+- Docs:
+  - Video: https://docs.beatapi.io/api-reference/video-api/muse-video-2
+  - Image: https://docs.beatapi.io/api-reference/image-api/muse-image-2
+  - Pricing: https://beatapi.io/pricing
+
+Muse Video 2 (POST /v1/videos/tasks, $0.01/s — 87.5% off Meta official $0.08/s):
+- Allowed fields ONLY: model ("muse-video-2"), prompt (1-5000 chars), reference_images (1-10 public https URLs, <=40MB), duration (4-30 integer seconds, default 10), aspect_ratio (21:9|16:9|4:3|1:1|3:4|9:16), resolution ("720p"), callback_url (<=2048 https URL).
+- Every video includes native synced audio. NEVER send: images, reference_videos, reference_audios, generate_audio, seed, task_type.
+
+Muse Image 2 (POST /v1/images/tasks, $0.008/img flat):
+- Allowed fields ONLY: model ("muse-image-2"), prompt (1-5000 chars), images (1-10 public https URLs, <=40MB — field is "images", NOT "reference_images"), aspect_ratio (auto|1:1|16:9|9:16|4:3|3:4), callback_url.
+- Fixed 1 image per task. NEVER send: resolution, size, output_format, quality, seed, background, enhance_prompt, n, reference_images.
+
+Async lifecycle:
+- Send a unique Idempotency-Key header (<=255 chars) per logical task.
+- Poll GET /v1/tasks/{task_id} (8s video / 5s image). Cancel queued tasks with POST /v1/tasks/{task_id}/cancel.
+- Upload local files first via POST /v1/files and pass data.url.

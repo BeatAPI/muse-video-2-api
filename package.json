@@ -1,0 +1,25 @@
+{
+  "name": "muse-video-2-api-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "BeatAPI",
+  "description": "Meta Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img) starter kit in Python, Node.js, TypeScript & cURL via BeatAPI.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/muse-video-2-api.git"
+  },
+  "homepage": "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+}

@@ -1,0 +1,20 @@
+# Windsurf Rules — BeatAPI Meta Muse Video 2 & Muse Image 2
+# Paste into .windsurfrules or Workspace Rules.
+
+Use BeatAPI (https://api.beatapi.io) with Bearer $BEATAPI_API_KEY for Meta Muse Video 2 and Muse Image 2:
+
+1. Muse Video 2 (`POST /v1/videos/tasks`, `$0.01/s` vs `$0.08/s` Meta official list rate):
+   - Required: `model: "muse-video-2"`, `prompt` (1-5000 chars).
+   - Optional: `reference_images` (1-10 public HTTPS URLs <=40MB), `duration` (4-30 integer, default 10), `aspect_ratio` (`21:9|16:9|4:3|1:1|3:4|9:16`), `resolution` (`720p`), `callback_url`.
+   - Native synced audio is always on. Never include `images`, `reference_videos`, `reference_audios`, `generate_audio`, `seed`, or `task_type`.
+
+2. Muse Image 2 (`POST /v1/images/tasks`, `$0.008/img` flat across all aspect ratios):
+   - Required: `model: "muse-image-2"`, `prompt` (1-5000 chars).
+   - Optional: `images` (1-10 public HTTPS URLs <=40MB; never `reference_images`), `aspect_ratio` (`auto|1:1|16:9|9:16|4:3|3:4`), `callback_url`.
+   - Always 1 image per task. Never include `resolution`, `size`, `output_format`, `quality`, `seed`, `background`, `enhance_prompt`, `n`, or `reference_images`.
+
+3. Shared operations:
+   - Upload local images: `POST /v1/files` -> use `data.url`.
+   - Poll task: `GET /v1/tasks/{task_id}` (8s video / 5s image); failed tasks normally refund reserved credits (subject to documented moderation-fee exceptions; reconcile via `data.usage.credits_charged` and `credits_settled`).
+   - Cancel queued task: `POST /v1/tasks/{task_id}/cancel`.
+   - References: https://docs.beatapi.io/api-reference/video-api/muse-video-2 and https://docs.beatapi.io/api-reference/image-api/muse-image-2

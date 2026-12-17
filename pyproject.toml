@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-muse-video-2"
+version = "0.1.0"
+description = "Zero-dependency Python SDK & CLI for Meta Muse Video 2 ($0.01/s, 87.5% off) and Muse Image 2 ($0.008/img) via BeatAPI."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "BeatAPI", email = "eric@beatapi.io"}]
+keywords = [
+  "muse-video-2",
+  "muse-video-2-api",
+  "muse-image-2",
+  "muse-image-2-api",
+  "meta-muse",
+  "video-generation",
+  "image-generation",
+  "beatapi",
+  "ai-agents",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+Documentation = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+Repository = "https://github.com/BeatAPI/muse-video-2-api"
+Issues = "https://github.com/BeatAPI/muse-video-2-api/issues"
+
+[project.scripts]
+beatapi-muse-video-2 = "beatapi_muse_video_2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

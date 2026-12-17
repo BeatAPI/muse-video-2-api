@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm install --ignore-scripts
+      - run: npm test
+      - run: python3 -m py_compile src/beatapi_muse_video_2/__init__.py src/beatapi_muse_video_2/client.py src/beatapi_muse_video_2/cli.py python/video_quickstart.py python/image_quickstart.py python/image_to_video_chain.py python/upload_and_animate.py tests/test_python_pkg.py
+      - run: python3 -m unittest discover -s tests -p "test_*.py" -v

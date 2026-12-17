@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+node_modules/
+.env
+.DS_Store
+*.mp4
+*.png
+*.webp
+*.jpg
+!assets/readme-hero.webp
