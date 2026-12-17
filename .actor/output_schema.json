@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Muse Video 2 & Muse Image 2 Validator Output",
+  "description": "Structured payload validation, workload estimate, or public BeatAPI model availability probe result.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Validation & Probe Dataset",
+      "description": "Dataset containing the structured JSON result for the requested Muse 2 validation or probe mode.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
