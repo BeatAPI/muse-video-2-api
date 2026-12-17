@@ -35,7 +35,8 @@
       "title": "Video Duration (4-30 whole seconds)",
       "type": "integer",
       "minimum": 4,
-      "maximum": 30
+      "maximum": 30,
+      "description": "Video length in whole seconds (4 to 30, default 10) for muse-video-2."
     },
     "aspectRatio": {
       "title": "Aspect Ratio",
@@ -55,12 +56,14 @@
     "videoClips": {
       "title": "Video Clips (for estimate_cost)",
       "type": "integer",
-      "minimum": 0
+      "minimum": 0,
+      "description": "Number of muse-video-2 video clips for estimate_cost."
     },
     "imageCount": {
       "title": "Image Count (for estimate_cost)",
       "type": "integer",
-      "minimum": 0
+      "minimum": 0,
+      "description": "Number of muse-image-2 images for estimate_cost."
     }
   },
   "required": [
