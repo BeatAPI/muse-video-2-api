@@ -1,0 +1,69 @@
+{
+  "title": "Muse Video 2 & Muse Image 2 API Explorer Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "Select offline payload validation, unit-cost calculation, or public model catalog check.",
+      "enum": [
+        "validate_request",
+        "estimate_cost",
+        "check_public_catalog"
+      ],
+      "default": "validate_request",
+      "editor": "select"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string",
+      "description": "Target model contract (muse-video-2 or muse-image-2).",
+      "enum": [
+        "muse-video-2",
+        "muse-image-2"
+      ],
+      "editor": "select"
+    },
+    "prompt": {
+      "title": "Prompt (1-5000 chars)",
+      "type": "string",
+      "description": "Scene or image prompt for payload validation.",
+      "editor": "textarea"
+    },
+    "duration": {
+      "title": "Video Duration (4-30 whole seconds)",
+      "type": "integer",
+      "minimum": 4,
+      "maximum": 30
+    },
+    "aspectRatio": {
+      "title": "Aspect Ratio",
+      "type": "string",
+      "description": "Video: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 (default 16:9). Image: auto, 1:1, 16:9, 9:16, 4:3, 3:4 (default auto).",
+      "editor": "textfield"
+    },
+    "referenceUrls": {
+      "title": "Reference Image HTTPS URLs (0-10)",
+      "type": "array",
+      "description": "Public HTTPS image URLs mapped to reference_images (muse-video-2) or images (muse-image-2).",
+      "items": {
+        "type": "string"
+      },
+      "editor": "stringList"
+    },
+    "videoClips": {
+      "title": "Video Clips (for estimate_cost)",
+      "type": "integer",
+      "minimum": 0
+    },
+    "imageCount": {
+      "title": "Image Count (for estimate_cost)",
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "mode"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "muse-video-2-api-validator-by-beatapi",
+  "title": "Muse Video 2 & Muse Image 2 API Validator & Explorer by BeatAPI",
+  "description": "Pre-flight parameter validator, cURL builder, and unit-cost estimator for Meta Muse Video 2 (muse-video-2) and Muse Image 2 (muse-image-2) async task contracts.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "muse-video-2-api-validator-by-beatapi",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pre-flight parameter validator, cURL builder, and unit-cost estimator for Muse Video 2 and Muse Image 2 on BeatAPI.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}
