@@ -6,6 +6,8 @@
 
 # Meta Muse Video 2 & Muse Image 2 API Starter Kit (Python, Node.js, TypeScript & cURL)
 
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
+
 Zero-dependency Python SDK (`beatapi-muse-video-2`), CLI, TypeScript client, Node.js scripts, and cURL examples for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) on **BeatAPI**.
 
 - **Muse Video 2**: 4–30s 720p videos with **native synced audio**, from text or **1–10 reference images**, at **`$0.01/s`** (vs Meta official API `$0.08/s` — **87.5% off / 8x cheaper**).
@@ -119,6 +121,12 @@ bash curl/examples.sh cancel task_xxx
 python3 -m unittest discover -s tests -p "test_*.py" -v
 npm test
 ```
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
+
+- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) — official BeatAPI access channel on RapidAPI Hub
 
 ## License
 MIT — see [LICENSE](./LICENSE).
