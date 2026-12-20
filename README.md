@@ -1,5 +1,7 @@
 # Muse Video 2 & Muse Image 2 API Validator & Explorer by BeatAPI
 
+**Official BeatAPI Live Pages:** [Muse Video 2 API](https://beatapi.io/muse-video-2-api) (`$0.01/sec`) · [Muse Image 2 API](https://beatapi.io/muse-image-2-api) (`$0.008/image`) · [Video API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2) · [Image API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2)
+
 Validate request payloads, generate compliant async JSON bodies, check public model availability, and calculate task unit costs for Meta Muse Video 2 (`muse-video-2`) and Muse Image 2 (`muse-image-2`) before writing production API calls.
 
 ## What this Actor solves
@@ -29,6 +31,8 @@ This Actor runs strictly on public schema logic and public catalog metadata. It 
 
 ## Official documentation and open-source SDKs
 
+- Muse Video 2 API (Live Specs & Pricing): https://beatapi.io/muse-video-2-api
+- Muse Image 2 API (Live Specs & Pricing): https://beatapi.io/muse-image-2-api
 - Muse Video 2 API Reference: https://docs.beatapi.io/api-reference/video-api/muse-video-2
 - Muse Image 2 API Reference: https://docs.beatapi.io/api-reference/image-api/muse-image-2
 - Python, Node.js, TypeScript and cURL Starter: https://github.com/BeatAPI/muse-video-2-api
