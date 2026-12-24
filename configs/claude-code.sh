@@ -6,8 +6,7 @@
 export BEATAPI_API_KEY="${BEATAPI_API_KEY:-sk-your-beatapi-key}"
 export BEATAPI_BASE_URL="https://api.beatapi.io"
 
-# Optional: connect BeatAPI live docs MCP server in Claude Code
-# claude mcp add --transport http beatapi-docs https://docs.beatapi.io/_mcp/server
+# Optional: see the BeatAPI MCP setup guide for Claude Code at https://beatapi.io/docs/integrations/mcp
 
 echo "BeatAPI Muse 2 environment ready:"
 echo "  Video endpoint: ${BEATAPI_BASE_URL}/v1/videos/tasks (model: muse-video-2, \$0.01/s)"
