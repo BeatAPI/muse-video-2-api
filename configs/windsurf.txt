@@ -17,4 +17,4 @@ Use BeatAPI (https://api.beatapi.io) with Bearer $BEATAPI_API_KEY for Meta Muse 
    - Upload local images: `POST /v1/files` -> use `data.url`.
    - Poll task: `GET /v1/tasks/{task_id}` (8s video / 5s image); failed tasks normally refund reserved credits (subject to documented moderation-fee exceptions; reconcile via `data.usage.credits_charged` and `credits_settled`).
    - Cancel queued task: `POST /v1/tasks/{task_id}/cancel`.
-   - References: https://docs.beatapi.io/api-reference/video-api/muse-video-2 and https://docs.beatapi.io/api-reference/image-api/muse-image-2
+   - References: https://beatapi.io/docs/api-reference/video-api/muse-video-2 and https://beatapi.io/docs/api-reference/image-api/muse-image-2

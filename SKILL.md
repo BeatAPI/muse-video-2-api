@@ -8,8 +8,8 @@ description: Integrate Meta Muse Video 2 ($0.01/s, 87.5% off official $0.08/s) a
 Use this skill when building, testing, or debugging **Meta Muse Video 2** (`muse-video-2`) or **Meta Muse Image 2** (`muse-image-2`) integrations through BeatAPI (`https://api.beatapi.io`).
 
 ## Authoritative Docs & Pricing
-- Muse Video 2 API docs: https://docs.beatapi.io/api-reference/video-api/muse-video-2
-- Muse Image 2 API docs: https://docs.beatapi.io/api-reference/image-api/muse-image-2
+- Muse Video 2 API docs: https://beatapi.io/docs/api-reference/video-api/muse-video-2
+- Muse Image 2 API docs: https://beatapi.io/docs/api-reference/image-api/muse-image-2
 - Live pricing & API keys: https://beatapi.io/pricing · https://beatapi.io/dashboard
 - **Muse Video 2**: `$0.01/s` (vs Meta official API `$0.08/s` — **87.5% off / 8x cheaper**; 4–30s 720p with native synced audio).
 - **Muse Image 2**: `$0.008/img` flat across all aspect ratios (1 image per task).

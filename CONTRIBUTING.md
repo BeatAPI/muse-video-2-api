@@ -13,7 +13,7 @@ npm test
 
 ## Contract Discipline
 - Keep every request parameter aligned with BeatAPI's live API references:
-  - [Muse Video 2 API Reference](https://docs.beatapi.io/api-reference/video-api/muse-video-2)
-  - [Muse Image 2 API Reference](https://docs.beatapi.io/api-reference/image-api/muse-image-2)
+  - [Muse Video 2 API Reference](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
+  - [Muse Image 2 API Reference](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
 - Never send unsupported fields (`images`, `reference_videos`, `reference_audios`, `generate_audio`, `seed`, `task_type` on `muse-video-2`; `resolution`, `size`, `output_format`, `quality`, `seed`, `background`, `enhance_prompt`, `n`, `reference_images` on `muse-image-2`).
 - Never commit real API keys or generated output media files.

@@ -4,8 +4,8 @@
 When generating code or API calls for Meta Muse Video 2 or Muse Image 2 on BeatAPI:
 - Base URL: https://api.beatapi.io (Authorization: Bearer $BEATAPI_API_KEY)
 - Docs:
-  - Video: https://docs.beatapi.io/api-reference/video-api/muse-video-2
-  - Image: https://docs.beatapi.io/api-reference/image-api/muse-image-2
+  - Video: https://beatapi.io/docs/api-reference/video-api/muse-video-2
+  - Image: https://beatapi.io/docs/api-reference/image-api/muse-image-2
   - Pricing: https://beatapi.io/pricing
 
 Muse Video 2 (POST /v1/videos/tasks, $0.01/s — 87.5% off Meta official $0.08/s):
