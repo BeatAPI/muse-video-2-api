@@ -1,3 +1,7 @@
+# [INPUT]: 同包客户端实现
+# [OUTPUT]: SDK 公共接口和发行版本
+# [POS]: Python 包入口
+# [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
 """Zero-dependency Python SDK & CLI for Meta Muse Video 2 & Muse Image 2 via BeatAPI."""
 from __future__ import annotations
 
@@ -81,4 +85,4 @@ __all__ = [
     "wait_for_task",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

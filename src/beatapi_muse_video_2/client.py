@@ -1,3 +1,7 @@
+# [INPUT]: 标准库与 BeatAPI 请求参数
+# [OUTPUT]: 请求构造与响应处理
+# [POS]: beatapi-muse-video-2 的 HTTP 客户端
+# [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
 """Zero-dependency Python client for Meta Muse Video 2 & Muse Image 2 on BeatAPI."""
 from __future__ import annotations
 
@@ -413,7 +417,7 @@ class BeatAPIMuseClient:
         headers: Dict[str, str] = {
             "Authorization": f"Bearer {key}",
             "Accept": "application/json",
-            "User-Agent": "beatapi-muse-video-2/0.1.0",
+            "User-Agent": "beatapi-muse-video-2/0.1.1",
         }
         if content_type:
             headers["Content-Type"] = content_type
