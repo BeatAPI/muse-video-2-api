@@ -1,27 +1,29 @@
-<a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api"><img src="./assets/readme-hero.webp" width="100%" alt="Meta Muse Video 2 and Muse Image 2 API starter kit on BeatAPI"></a>
-
-[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [API docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api)
+<a href="https://beatapi.io/muse-video-2-api"><img src="./assets/readme-hero.webp" width="100%" alt="Meta Muse Video 2 and Muse Image 2 API starter kit"></a>
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY)\
 [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
 
-**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+**[Muse Image 2 API](https://beatapi.io/muse-image-2-api)** · [Muse Video 2 Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Muse Image 2 Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2) · [API Docs](https://beatapi.io/docs) · [Dashboard](https://beatapi.io/dashboard)
 
-**Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
+# Muse Video 2 and Muse Image 2 API starter kit
 
-**[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api)** · **[Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api)** · [Muse Video 2 Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [Muse Image 2 Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api) · [Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api)
+Muse Video 2 is Meta's video generation model for 4–30 second 720p clips with synchronized audio and up to 10 reference images.
 
-# Meta Muse Video 2 & Muse Image 2 API Starter Kit (Python, Node.js, TypeScript & cURL)
+The Python SDK and CLI can generate a Muse Image 2 keyframe and pass its URL to Muse Video 2. The starter kit also includes Node.js, TypeScript and cURL examples.
+
+[Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [API pricing](https://beatapi.io/pricing)
 
 [![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
-Zero-dependency Python SDK (`beatapi-muse-video-2`), CLI, TypeScript client, Node.js scripts, and cURL examples for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) on **BeatAPI**.
-
-- **Muse Video 2**: 4–30s 720p videos with **native synced audio**, from text or **1–10 reference images**, at **`$0.01/s`** (vs Meta official API `$0.08/s` — **87.5% off / 8x cheaper**).
+- **Muse Video 2**: 4–30s 720p videos with **native synced audio**, from text or **1–10 reference images**, at **`$0.01/s`** (vs Meta official API `$0.08/s` · **87.5% off**).
 - **Muse Image 2**: Text-to-image and multi-reference editing (1–10 images) at **`$0.008/img` flat** across all aspect ratios (20% below Meta official ~$0.01/img).
 - **Billing & retry safeguards**: Failed tasks normally refund the reserved credits (subject to documented moderation-fee exceptions; reconcile via `data.usage.credits_charged` and `credits_settled`; queued tasks can be cancelled via `POST /v1/tasks/{task_id}/cancel`), and `Idempotency-Key` prevents accidental duplicate charges across retries.
 - **Built-in 400 guard**: Client-side validators actively reject unsupported fields before any HTTP request is sent.
+
+**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+
+**Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API · 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
 ## Pricing Snapshot (BeatAPI vs Meta Official API)
 
@@ -30,7 +32,7 @@ Zero-dependency Python SDK (`beatapi-muse-video-2`), CLI, TypeScript client, Nod
 | **`muse-video-2`** (720p + native audio) | `POST /v1/videos/tasks` | **`$0.01 / sec`** (10s = `$0.10`, 30s = `$0.30`) | `$0.08 / sec` (10s = `$0.80`, 30s = `$2.40`) | **87.5% off (8x cheaper)** | Normally refunded (subject to moderation-fee exceptions; check `usage.credits_charged` / `credits_settled`) |
 | **`muse-image-2`** (1 image/task, all ratios) | `POST /v1/images/tasks` | **`$0.008 / image`** | `~$0.01 / image` | **20% off** | Normally refunded (subject to moderation-fee exceptions; check `usage.credits_charged` / `credits_settled`) |
 
-Verify live rates anytime on [beatapi.io/pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api).
+Verify live rates anytime on [API pricing](https://beatapi.io/pricing).
 
 ## Exact API Contracts & 400-Prevention Guardrails
 
@@ -61,7 +63,7 @@ Verify live rates anytime on [beatapi.io/pricing](https://beatapi.io/pricing?utm
 ## Quickstart
 
 ### 1. Set your API key
-Create a key in the [BeatAPI Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-api):
+Create a key in the [API key dashboard](https://beatapi.io/dashboard):
 
 ```bash
 export BEATAPI_API_KEY="sk-your-beatapi-key"
@@ -134,7 +136,17 @@ npm test
 
 [![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
-- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) — official BeatAPI access channel on RapidAPI Hub
+- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
 ## License
-MIT — see [LICENSE](./LICENSE).
+MIT · see [LICENSE](./LICENSE).
+
+## Companion repositories
+
+| Repository | Use |
+|---|---|
+| [muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) | Python SDK and API examples |
+| [muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) | MCP server |
+| [n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n workflows |
+| [comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) | ComfyUI nodes |
+| [awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | Prompt gallery |
