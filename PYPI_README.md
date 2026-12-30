@@ -1,8 +1,8 @@
 # beatapi-muse-video-2
 
-Python client for the [Muse Video 2 API](https://beatapi.io/muse-video-2-api) on BeatAPI. Call Muse Video 2 generation endpoints from Python using a single `BEATAPI_API_KEY`.
+Muse Video 2 is Meta's video generation model for 4–30 second 720p clips with synchronized audio and up to 10 reference images.
 
-Review request schemas in the [Muse Video 2 API Documentation](https://beatapi.io/docs/api-reference/video-api/muse-video-2), browse sample prompts in the [Muse Video 2 Prompt Gallery](https://beatapi.io/muse-video-2-prompts), and check pay-as-you-go rates on [BeatAPI Pricing](https://beatapi.io/pricing).
+The Python client reads `BEATAPI_API_KEY` to submit and track generation tasks.
 
 ## Installation
 
@@ -27,13 +27,13 @@ print(client.wait_for_task(task["id"]))
 
 ## Pricing snapshot
 
-Video costs $0.01/s and images cost $0.008 each.
+Muse Video 2 costs $0.01 per second. Muse Image 2 costs $0.008 per image.
 
 ## Resources
 
 - **Model Page**: [Muse Video 2 API](https://beatapi.io/muse-video-2-api)
-- **Pricing**: [BeatAPI Pricing](https://beatapi.io/pricing)
+- **Pricing**: [API pricing](https://beatapi.io/pricing)
 - **API Reference**: [Muse Video 2 API Documentation](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
-- **Prompt Examples**: [Muse Video 2 Prompt Gallery](https://beatapi.io/muse-video-2-prompts)
-- **Repository**: [BeatAPI/muse-video-2-api on GitHub](https://github.com/BeatAPI/muse-video-2-api)
-- **Issues**: [BeatAPI/muse-video-2-api issues](https://github.com/BeatAPI/muse-video-2-api/issues)
+- **Prompt Examples**: [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts)
+- **Repository**: [muse-video-2-api on GitHub](https://github.com/BeatAPI/muse-video-2-api)
+- **Issues**: [muse-video-2-api issues](https://github.com/BeatAPI/muse-video-2-api/issues)

@@ -1,17 +1,21 @@
 ---
 name: muse-video-2-api
-description: Integrate Meta Muse Video 2 ($0.01/s, 87.5% off official $0.08/s) and Muse Image 2 ($0.008/img flat) via BeatAPI with strict 400-prevention validation, local /v1/files uploads, async task polling, and Image 2 -> Video 2 chaining.
+description: Muse Video 2 API and Muse Image 2 examples in Python, Node.js, TypeScript and cURL, with a Python SDK and CLI.
 ---
 
-# Meta Muse Video 2 & Muse Image 2 API Skill (BeatAPI)
+# Muse Video 2 and Muse Image 2 API starter kit skill
 
-Use this skill when building, testing, or debugging **Meta Muse Video 2** (`muse-video-2`) or **Meta Muse Image 2** (`muse-image-2`) integrations through BeatAPI (`https://api.beatapi.io`).
+Muse Video 2 is Meta's video generation model for 4–30 second 720p clips with synchronized audio and up to 10 reference images.
+
+[Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [API pricing](https://beatapi.io/pricing)
+
+The Python SDK and CLI can generate a Muse Image 2 keyframe and pass its URL to Muse Video 2. The starter kit also includes Node.js, TypeScript and cURL examples.
 
 ## Authoritative Docs & Pricing
 - Muse Video 2 API docs: https://beatapi.io/docs/api-reference/video-api/muse-video-2
 - Muse Image 2 API docs: https://beatapi.io/docs/api-reference/image-api/muse-image-2
 - Live pricing & API keys: https://beatapi.io/pricing · https://beatapi.io/dashboard
-- **Muse Video 2**: `$0.01/s` (vs Meta official API `$0.08/s` — **87.5% off / 8x cheaper**; 4–30s 720p with native synced audio).
+- **Muse Video 2**: `$0.01/s` (vs Meta official API `$0.08/s` · **87.5% off**; 4–30s 720p with native synced audio).
 - **Muse Image 2**: `$0.008/img` flat across all aspect ratios (1 image per task).
 - **Refunds & cancellation**: Failed tasks normally refund the reserved credits (subject to documented moderation-fee exceptions; reconcile via `data.usage.credits_charged` and `credits_settled`; queued tasks can be cancelled via `POST /v1/tasks/{task_id}/cancel`).
 
@@ -22,7 +26,7 @@ Use this skill when building, testing, or debugging **Meta Muse Video 2** (`muse
 - **Blocked (400 if sent)**: `images`, `reference_videos`, `reference_audios`, `generate_audio`, `seed`, `task_type`. Every video includes native synced audio automatically.
 
 ### `POST https://api.beatapi.io/v1/images/tasks` (`muse-image-2`)
-- **Allowed**: `model` (`"muse-image-2"`), `prompt` (1–5000 chars), `images` (1–10 public HTTPS URLs, ≤40 MB — field is `images`, NOT `reference_images`), `aspect_ratio` (`auto|1:1|16:9|9:16|4:3|3:4`, default `auto`), `callback_url` (≤2048 chars HTTPS).
+- **Allowed**: `model` (`"muse-image-2"`), `prompt` (1–5000 chars), `images` (1–10 public HTTPS URLs, ≤40 MB · field is `images`, NOT `reference_images`), `aspect_ratio` (`auto|1:1|16:9|9:16|4:3|3:4`, default `auto`), `callback_url` (≤2048 chars HTTPS).
 - **Blocked (400 if sent)**: `resolution`, `size`, `output_format`, `quality`, `seed`, `background`, `enhance_prompt`, `n`, `reference_images`.
 
 ### Async Task Helpers
