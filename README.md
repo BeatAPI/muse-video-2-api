@@ -25,6 +25,8 @@ The Python SDK and CLI can generate a Muse Image 2 keyframe and pass its URL to 
 
 **Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API · 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
+**Пример на русском** · [Из одного фото банки — десять роликов с Nano Banana 3 и Muse Video 2](https://www.youtube.com/watch?v=T3kYwpsyEyY). В записи готовых задач видно, почему один вариант убрали из-за обрезанного кадра, а другой — из-за лишних ударов мяча.
+
 ## Pricing Snapshot (BeatAPI vs Meta Official API)
 
 | Model | Endpoint | BeatAPI Rate | Meta Official API List Rate | Savings | Failed Task Settlement |
